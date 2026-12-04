@@ -324,5 +324,13 @@
     "rgb": [176, 167, 60],
     "name": "Tender Dandelion",
     "notes": [47, 65, 73, 77, 102]
+  },
+  {
+    "day": 41,
+    "date": "2026-12-04",
+    "hex": "#4B4AFF",
+    "rgb": [75, 74, 255],
+    "name": "Glowing Cobalt",
+    "notes": [29, 38, 95, 103, 105]
   }
 ]
