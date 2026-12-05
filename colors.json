@@ -332,5 +332,13 @@
     "rgb": [75, 74, 255],
     "name": "Glowing Cobalt",
     "notes": [29, 38, 95, 103, 105]
+  },
+  {
+    "day": 42,
+    "date": "2026-12-05",
+    "hex": "#9B3EF6",
+    "rgb": [155, 62, 246],
+    "name": "Vibrant Heliotrope",
+    "notes": [50, 52, 54, 74, 76]
   }
 ]
