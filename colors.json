@@ -340,5 +340,13 @@
     "rgb": [155, 62, 246],
     "name": "Vibrant Heliotrope",
     "notes": [50, 52, 54, 74, 76]
+  },
+  {
+    "day": 43,
+    "date": "2026-12-06",
+    "hex": "#8C1FCA",
+    "rgb": [140, 31, 202],
+    "name": "Ardent Pansy",
+    "notes": [23, 24, 54, 90, 100]
   }
 ]
