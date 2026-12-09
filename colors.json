@@ -364,5 +364,13 @@
     "rgb": [223, 107, 93],
     "name": "Electric Brick",
     "notes": [40, 44, 62, 66, 83]
+  },
+  {
+    "day": 46,
+    "date": "2026-12-09",
+    "hex": "#A5064D",
+    "rgb": [165, 6, 77],
+    "name": "Storm-lit Raspberry",
+    "notes": [26, 59, 73, 80, 90]
   }
 ]
