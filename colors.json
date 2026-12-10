@@ -372,5 +372,13 @@
     "rgb": [165, 6, 77],
     "name": "Storm-lit Raspberry",
     "notes": [26, 59, 73, 80, 90]
+  },
+  {
+    "day": 47,
+    "date": "2026-12-10",
+    "hex": "#2EDF62",
+    "rgb": [46, 223, 98],
+    "name": "Basil Bloom",
+    "notes": [38, 60, 71, 86, 88]
   }
 ]
