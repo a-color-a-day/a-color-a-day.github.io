@@ -404,5 +404,13 @@
     "rgb": [113, 58, 147],
     "name": "Breezy Periwinkle",
     "notes": [61, 80, 91, 101, 103]
+  },
+  {
+    "day": 51,
+    "date": "2026-12-14",
+    "hex": "#29A87C",
+    "rgb": [41, 168, 124],
+    "name": "Shining Verdigris",
+    "notes": [39, 46, 59, 90, 106]
   }
 ]

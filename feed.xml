@@ -5,7 +5,16 @@
 <link>https://a-color-a-day.github.io/</link>
 <description>One small splash of color per day – for eternity.</description>
 <atom:link href="https://a-color-a-day.github.io/feed.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Sun, 13 Dec 2026 12:00:00 +0000</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 12:00:00 +0000</lastBuildDate>
+<item>
+<title>Day 00051: Shining Verdigris</title>
+<link>https://a-color-a-day.github.io/#51</link>
+<guid isPermaLink="false">acolorday-51</guid>
+<pubDate>Mon, 14 Dec 2026 12:00:00 +0000</pubDate>
+<description>Shining Verdigris – #29A87C – RGB (41, 168, 124). One small splash of color per day – for eternity. #ColorOfTheDay #Color #Farbe #GenerativeArt</description>
+<enclosure url="https://a-color-a-day.github.io/pins/day-00051.png" length="6518" type="image/png"/>
+<media:content url="https://a-color-a-day.github.io/pins/day-00051.png" medium="image" type="image/png" width="1000" height="1500"/>
+</item>
 <item>
 <title>Day 00050: Breezy Periwinkle</title>
 <link>https://a-color-a-day.github.io/#50</link>
@@ -446,15 +455,6 @@
 <description>Deep-sea Purple – #372BAC – RGB (55, 43, 172). One small splash of color per day – for eternity. #ColorOfTheDay #Color #Farbe #GenerativeArt</description>
 <enclosure url="https://a-color-a-day.github.io/pins/day-00002.png" length="6518" type="image/png"/>
 <media:content url="https://a-color-a-day.github.io/pins/day-00002.png" medium="image" type="image/png" width="1000" height="1500"/>
-</item>
-<item>
-<title>Day 00001: Lilac Mist</title>
-<link>https://a-color-a-day.github.io/#1</link>
-<guid isPermaLink="false">acolorday-1</guid>
-<pubDate>Sun, 25 Oct 2026 12:00:00 +0000</pubDate>
-<description>Lilac Mist – #B8ABC5 – RGB (184, 171, 197). One small splash of color per day – for eternity. #ColorOfTheDay #Color #Farbe #GenerativeArt</description>
-<enclosure url="https://a-color-a-day.github.io/pins/day-00001.png" length="6520" type="image/png"/>
-<media:content url="https://a-color-a-day.github.io/pins/day-00001.png" medium="image" type="image/png" width="1000" height="1500"/>
 </item>
 </channel>
 </rss>
