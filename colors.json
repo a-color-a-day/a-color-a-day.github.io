@@ -412,5 +412,13 @@
     "rgb": [41, 168, 124],
     "name": "Shining Verdigris",
     "notes": [39, 46, 59, 90, 106]
+  },
+  {
+    "day": 52,
+    "date": "2026-12-15",
+    "hex": "#E59D46",
+    "rgb": [229, 157, 70],
+    "name": "Resplendent Paprika",
+    "notes": [25, 31, 39, 53, 56]
   }
 ]

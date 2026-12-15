@@ -5,7 +5,16 @@
 <link>https://a-color-a-day.github.io/</link>
 <description>One small splash of color per day – for eternity.</description>
 <atom:link href="https://a-color-a-day.github.io/feed.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Mon, 14 Dec 2026 12:00:00 +0000</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 12:00:00 +0000</lastBuildDate>
+<item>
+<title>Day 00052: Resplendent Paprika</title>
+<link>https://a-color-a-day.github.io/#52</link>
+<guid isPermaLink="false">acolorday-52</guid>
+<pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
+<description>Resplendent Paprika – #E59D46 – RGB (229, 157, 70). One small splash of color per day – for eternity. #ColorOfTheDay #Color #Farbe #GenerativeArt</description>
+<enclosure url="https://a-color-a-day.github.io/pins/day-00052.png" length="6518" type="image/png"/>
+<media:content url="https://a-color-a-day.github.io/pins/day-00052.png" medium="image" type="image/png" width="1000" height="1500"/>
+</item>
 <item>
 <title>Day 00051: Shining Verdigris</title>
 <link>https://a-color-a-day.github.io/#51</link>
@@ -446,15 +455,6 @@
 <description>Vivid Emerald – #51AF11 – RGB (81, 175, 17). One small splash of color per day – for eternity. #ColorOfTheDay #Color #Farbe #GenerativeArt</description>
 <enclosure url="https://a-color-a-day.github.io/pins/day-00003.png" length="6518" type="image/png"/>
 <media:content url="https://a-color-a-day.github.io/pins/day-00003.png" medium="image" type="image/png" width="1000" height="1500"/>
-</item>
-<item>
-<title>Day 00002: Deep-sea Purple</title>
-<link>https://a-color-a-day.github.io/#2</link>
-<guid isPermaLink="false">acolorday-2</guid>
-<pubDate>Mon, 26 Oct 2026 12:00:00 +0000</pubDate>
-<description>Deep-sea Purple – #372BAC – RGB (55, 43, 172). One small splash of color per day – for eternity. #ColorOfTheDay #Color #Farbe #GenerativeArt</description>
-<enclosure url="https://a-color-a-day.github.io/pins/day-00002.png" length="6518" type="image/png"/>
-<media:content url="https://a-color-a-day.github.io/pins/day-00002.png" medium="image" type="image/png" width="1000" height="1500"/>
 </item>
 </channel>
 </rss>
