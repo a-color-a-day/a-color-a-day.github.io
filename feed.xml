@@ -5,7 +5,16 @@
 <link>https://a-color-a-day.github.io/</link>
 <description>One small splash of color per day – for eternity.</description>
 <atom:link href="https://a-color-a-day.github.io/feed.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Tue, 15 Dec 2026 12:00:00 +0000</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 12:00:00 +0000</lastBuildDate>
+<item>
+<title>Day 00053: Vivid Bamboo</title>
+<link>https://a-color-a-day.github.io/#53</link>
+<guid isPermaLink="false">acolorday-53</guid>
+<pubDate>Wed, 16 Dec 2026 12:00:00 +0000</pubDate>
+<description>Vivid Bamboo – #37D11D – RGB (55, 209, 29). One small splash of color per day – for eternity. #ColorOfTheDay #Color #Farbe #GenerativeArt</description>
+<enclosure url="https://a-color-a-day.github.io/pins/day-00053.png" length="6520" type="image/png"/>
+<media:content url="https://a-color-a-day.github.io/pins/day-00053.png" medium="image" type="image/png" width="1000" height="1500"/>
+</item>
 <item>
 <title>Day 00052: Resplendent Paprika</title>
 <link>https://a-color-a-day.github.io/#52</link>
@@ -446,15 +455,6 @@
 <description>Radiant Pine – #2ED68F – RGB (46, 214, 143). One small splash of color per day – for eternity. #ColorOfTheDay #Color #Farbe #GenerativeArt</description>
 <enclosure url="https://a-color-a-day.github.io/pins/day-00004.png" length="6518" type="image/png"/>
 <media:content url="https://a-color-a-day.github.io/pins/day-00004.png" medium="image" type="image/png" width="1000" height="1500"/>
-</item>
-<item>
-<title>Day 00003: Vivid Emerald</title>
-<link>https://a-color-a-day.github.io/#3</link>
-<guid isPermaLink="false">acolorday-3</guid>
-<pubDate>Tue, 27 Oct 2026 12:00:00 +0000</pubDate>
-<description>Vivid Emerald – #51AF11 – RGB (81, 175, 17). One small splash of color per day – for eternity. #ColorOfTheDay #Color #Farbe #GenerativeArt</description>
-<enclosure url="https://a-color-a-day.github.io/pins/day-00003.png" length="6518" type="image/png"/>
-<media:content url="https://a-color-a-day.github.io/pins/day-00003.png" medium="image" type="image/png" width="1000" height="1500"/>
 </item>
 </channel>
 </rss>
