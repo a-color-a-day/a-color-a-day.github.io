@@ -5,7 +5,16 @@
 <link>https://a-color-a-day.github.io/</link>
 <description>One small splash of color per day – for eternity.</description>
 <atom:link href="https://a-color-a-day.github.io/feed.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Wed, 16 Dec 2026 12:00:00 +0000</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 12:00:00 +0000</lastBuildDate>
+<item>
+<title>Day 00054: Spirited Amethyst</title>
+<link>https://a-color-a-day.github.io/#54</link>
+<guid isPermaLink="false">acolorday-54</guid>
+<pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
+<description>Spirited Amethyst – #8526CB – RGB (133, 38, 203). One small splash of color per day – for eternity. #ColorOfTheDay #Color #Farbe #GenerativeArt</description>
+<enclosure url="https://a-color-a-day.github.io/pins/day-00054.png" length="6518" type="image/png"/>
+<media:content url="https://a-color-a-day.github.io/pins/day-00054.png" medium="image" type="image/png" width="1000" height="1500"/>
+</item>
 <item>
 <title>Day 00053: Vivid Bamboo</title>
 <link>https://a-color-a-day.github.io/#53</link>
@@ -446,15 +455,6 @@
 <description>Radiant Lavender – #A37FB9 – RGB (163, 127, 185). One small splash of color per day – for eternity. #ColorOfTheDay #Color #Farbe #GenerativeArt</description>
 <enclosure url="https://a-color-a-day.github.io/pins/day-00005.png" length="6518" type="image/png"/>
 <media:content url="https://a-color-a-day.github.io/pins/day-00005.png" medium="image" type="image/png" width="1000" height="1500"/>
-</item>
-<item>
-<title>Day 00004: Radiant Pine</title>
-<link>https://a-color-a-day.github.io/#4</link>
-<guid isPermaLink="false">acolorday-4</guid>
-<pubDate>Wed, 28 Oct 2026 12:00:00 +0000</pubDate>
-<description>Radiant Pine – #2ED68F – RGB (46, 214, 143). One small splash of color per day – for eternity. #ColorOfTheDay #Color #Farbe #GenerativeArt</description>
-<enclosure url="https://a-color-a-day.github.io/pins/day-00004.png" length="6518" type="image/png"/>
-<media:content url="https://a-color-a-day.github.io/pins/day-00004.png" medium="image" type="image/png" width="1000" height="1500"/>
 </item>
 </channel>
 </rss>

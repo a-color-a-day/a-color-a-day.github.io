@@ -428,5 +428,13 @@
     "rgb": [55, 209, 29],
     "name": "Vivid Bamboo",
     "notes": [28, 30, 51, 75, 92]
+  },
+  {
+    "day": 54,
+    "date": "2026-12-17",
+    "hex": "#8526CB",
+    "rgb": [133, 38, 203],
+    "name": "Spirited Amethyst",
+    "notes": [26, 38, 55, 81, 93]
   }
 ]
