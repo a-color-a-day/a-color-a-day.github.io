@@ -436,5 +436,13 @@
     "rgb": [133, 38, 203],
     "name": "Spirited Amethyst",
     "notes": [26, 38, 55, 81, 93]
+  },
+  {
+    "day": 55,
+    "date": "2026-12-18",
+    "hex": "#F4AE7D",
+    "rgb": [244, 174, 125],
+    "name": "Gleaming Cream",
+    "notes": [22, 30, 44, 71, 85]
   }
 ]
