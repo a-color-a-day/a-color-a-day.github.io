@@ -5,7 +5,16 @@
 <link>https://a-color-a-day.github.io/</link>
 <description>One small splash of color per day – for eternity.</description>
 <atom:link href="https://a-color-a-day.github.io/feed.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Fri, 18 Dec 2026 12:00:00 +0000</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 12:00:00 +0000</lastBuildDate>
+<item>
+<title>Day 00056: Strong Will</title>
+<link>https://a-color-a-day.github.io/#56</link>
+<guid isPermaLink="false">acolorday-56</guid>
+<pubDate>Sat, 19 Dec 2026 12:00:00 +0000</pubDate>
+<description>Strong Will – #1C568A – RGB (28, 86, 138). One small splash of color per day – for eternity. #ColorOfTheDay #Color #Farbe #GenerativeArt</description>
+<enclosure url="https://a-color-a-day.github.io/pins/day-00056.png" length="6518" type="image/png"/>
+<media:content url="https://a-color-a-day.github.io/pins/day-00056.png" medium="image" type="image/png" width="1000" height="1500"/>
+</item>
 <item>
 <title>Day 00055: Gleaming Cream</title>
 <link>https://a-color-a-day.github.io/#55</link>
@@ -446,15 +455,6 @@
 <description>Pure Plum – #F71FD4 – RGB (247, 31, 212). One small splash of color per day – for eternity. #ColorOfTheDay #Color #Farbe #GenerativeArt</description>
 <enclosure url="https://a-color-a-day.github.io/pins/day-00007.png" length="6519" type="image/png"/>
 <media:content url="https://a-color-a-day.github.io/pins/day-00007.png" medium="image" type="image/png" width="1000" height="1500"/>
-</item>
-<item>
-<title>Day 00006: Luminous Indigo</title>
-<link>https://a-color-a-day.github.io/#6</link>
-<guid isPermaLink="false">acolorday-6</guid>
-<pubDate>Fri, 30 Oct 2026 12:00:00 +0000</pubDate>
-<description>Luminous Indigo – #5626CE – RGB (86, 38, 206). One small splash of color per day – for eternity. #ColorOfTheDay #Color #Farbe #GenerativeArt</description>
-<enclosure url="https://a-color-a-day.github.io/pins/day-00006.png" length="6518" type="image/png"/>
-<media:content url="https://a-color-a-day.github.io/pins/day-00006.png" medium="image" type="image/png" width="1000" height="1500"/>
 </item>
 </channel>
 </rss>
