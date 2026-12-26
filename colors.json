@@ -500,5 +500,13 @@
     "rgb": [82, 213, 181],
     "name": "Pure Tidepool",
     "notes": [27, 32, 48, 89, 102]
+  },
+  {
+    "day": 63,
+    "date": "2026-12-26",
+    "hex": "#46F58B",
+    "rgb": [70, 245, 139],
+    "name": "Flourishing Eucalyptus",
+    "notes": [21, 39, 56, 66, 90]
   }
 ]

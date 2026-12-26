@@ -5,7 +5,16 @@
 <link>https://a-color-a-day.github.io/</link>
 <description>One small splash of color per day – for eternity.</description>
 <atom:link href="https://a-color-a-day.github.io/feed.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Fri, 25 Dec 2026 12:00:00 +0000</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 12:00:00 +0000</lastBuildDate>
+<item>
+<title>Day 00063: Flourishing Eucalyptus</title>
+<link>https://a-color-a-day.github.io/#63</link>
+<guid isPermaLink="false">acolorday-63</guid>
+<pubDate>Sat, 26 Dec 2026 12:00:00 +0000</pubDate>
+<description>Flourishing Eucalyptus – #46F58B – RGB (70, 245, 139). One small splash of color per day – for eternity. #ColorOfTheDay #Color #Farbe #GenerativeArt</description>
+<enclosure url="https://a-color-a-day.github.io/pins/day-00063.png" length="6518" type="image/png"/>
+<media:content url="https://a-color-a-day.github.io/pins/day-00063.png" medium="image" type="image/png" width="1000" height="1500"/>
+</item>
 <item>
 <title>Day 00062: Pure Tidepool</title>
 <link>https://a-color-a-day.github.io/#62</link>
@@ -446,15 +455,6 @@
 <description>Glimmering Orchid – #FAA8C6 – RGB (250, 168, 198). One small splash of color per day – for eternity. #ColorOfTheDay #Color #Farbe #GenerativeArt</description>
 <enclosure url="https://a-color-a-day.github.io/pins/day-00014.png" length="6519" type="image/png"/>
 <media:content url="https://a-color-a-day.github.io/pins/day-00014.png" medium="image" type="image/png" width="1000" height="1500"/>
-</item>
-<item>
-<title>Day 00013: Brilliant Ruby</title>
-<link>https://a-color-a-day.github.io/#13</link>
-<guid isPermaLink="false">acolorday-13</guid>
-<pubDate>Fri, 06 Nov 2026 12:00:00 +0000</pubDate>
-<description>Brilliant Ruby – #C01B2D – RGB (192, 27, 45). One small splash of color per day – for eternity. #ColorOfTheDay #Color #Farbe #GenerativeArt</description>
-<enclosure url="https://a-color-a-day.github.io/pins/day-00013.png" length="6519" type="image/png"/>
-<media:content url="https://a-color-a-day.github.io/pins/day-00013.png" medium="image" type="image/png" width="1000" height="1500"/>
 </item>
 </channel>
 </rss>
