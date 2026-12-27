@@ -508,5 +508,13 @@
     "rgb": [70, 245, 139],
     "name": "Flourishing Eucalyptus",
     "notes": [21, 39, 56, 66, 90]
+  },
+  {
+    "day": 64,
+    "date": "2026-12-27",
+    "hex": "#D69BED",
+    "rgb": [214, 155, 237],
+    "name": "Hyacinth Veil",
+    "notes": [35, 63, 76, 80, 106]
   }
 ]
