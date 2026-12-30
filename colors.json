@@ -532,5 +532,13 @@
     "rgb": [137, 215, 54],
     "name": "Passionate Sprout",
     "notes": [52, 55, 57, 62, 67]
+  },
+  {
+    "day": 67,
+    "date": "2026-12-30",
+    "hex": "#BF32F3",
+    "rgb": [191, 50, 243],
+    "name": "Indigo Tide",
+    "notes": [32, 47, 57, 71, 97]
   }
 ]
