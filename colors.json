@@ -548,5 +548,13 @@
     "rgb": [163, 40, 128],
     "name": "Blooming Hibiscus",
     "notes": [23, 82, 88, 94, 106]
+  },
+  {
+    "day": 69,
+    "date": "2027-01-01",
+    "hex": "#BDCDDB",
+    "rgb": [189, 205, 219],
+    "name": "Winter Scene",
+    "notes": [25, 37, 48, 58, 89]
   }
 ]
