@@ -556,5 +556,13 @@
     "rgb": [189, 205, 219],
     "name": "Winter Scene",
     "notes": [25, 37, 48, 58, 89]
+  },
+  {
+    "day": 70,
+    "date": "2027-01-02",
+    "hex": "#6168BC",
+    "rgb": [97, 104, 188],
+    "name": "Sunlit Ultramarine",
+    "notes": [43, 46, 58, 65, 68]
   }
 ]

@@ -5,7 +5,16 @@
 <link>https://a-color-a-day.github.io/</link>
 <description>One small splash of color per day – for eternity.</description>
 <atom:link href="https://a-color-a-day.github.io/feed.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Fri, 01 Jan 2027 12:00:00 +0000</lastBuildDate>
+<lastBuildDate>Sat, 02 Jan 2027 12:00:00 +0000</lastBuildDate>
+<item>
+<title>Day 00070: Sunlit Ultramarine</title>
+<link>https://a-color-a-day.github.io/#70</link>
+<guid isPermaLink="false">acolorday-70</guid>
+<pubDate>Sat, 02 Jan 2027 12:00:00 +0000</pubDate>
+<description>Sunlit Ultramarine – #6168BC – RGB (97, 104, 188). One small splash of color per day – for eternity. #ColorOfTheDay #Color #Farbe #GenerativeArt</description>
+<enclosure url="https://a-color-a-day.github.io/pins/day-00070.png" length="6518" type="image/png"/>
+<media:content url="https://a-color-a-day.github.io/pins/day-00070.png" medium="image" type="image/png" width="1000" height="1500"/>
+</item>
 <item>
 <title>Day 00069: Winter Scene</title>
 <link>https://a-color-a-day.github.io/#69</link>
@@ -446,15 +455,6 @@
 <description>Obsidian Silence – #1A3328 – RGB (26, 51, 40). One small splash of color per day – for eternity. #ColorOfTheDay #Color #Farbe #GenerativeArt</description>
 <enclosure url="https://a-color-a-day.github.io/pins/day-00021.png" length="6519" type="image/png"/>
 <media:content url="https://a-color-a-day.github.io/pins/day-00021.png" medium="image" type="image/png" width="1000" height="1500"/>
-</item>
-<item>
-<title>Day 00020: Lake Tide</title>
-<link>https://a-color-a-day.github.io/#20</link>
-<guid isPermaLink="false">acolorday-20</guid>
-<pubDate>Fri, 13 Nov 2026 12:00:00 +0000</pubDate>
-<description>Lake Tide – #598C8F – RGB (89, 140, 143). One small splash of color per day – for eternity. #ColorOfTheDay #Color #Farbe #GenerativeArt</description>
-<enclosure url="https://a-color-a-day.github.io/pins/day-00020.png" length="6519" type="image/png"/>
-<media:content url="https://a-color-a-day.github.io/pins/day-00020.png" medium="image" type="image/png" width="1000" height="1500"/>
 </item>
 </channel>
 </rss>
